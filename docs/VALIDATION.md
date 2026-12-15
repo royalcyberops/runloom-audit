@@ -14,7 +14,7 @@ Local release candidate, Linux x86-64, Python 3.12.14, Node 24.22.3, system Chro
 | Security | Checked unauthorized HTTP and WebSocket requests, foreign origin/host, SQL parameter handling, HTML escaping and static path isolation. A known canary stayed out of database files and all three exports. Benign git status and ordinary source edits were negative fixtures. No statistical accuracy claims. |
 | Dependencies | npm audit and pip-audit against the resolved runtime packages returned no known advisories during testing. This is a point-in-time result. |
 | Container | Built Linux image offline with downloaded wheels, ran doctor and a monitored Python command without networking. |
-| Platforms | Windows and macOS runners configured, not executed here. Hosted GitHub Actions and release flow unverified. |
+| Platforms | [Hosted CI](https://github.com/royalcyberops/runloom-audit/actions/runs/49483627819) passed on Windows, macOS and Ubuntu for v0.1.0. Browser CI runs on Linux only. Manual Windows and macOS testing remains open. |
 
 ## Resource smoke test
 

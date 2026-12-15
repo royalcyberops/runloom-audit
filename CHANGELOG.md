@@ -1,6 +1,6 @@
 # Changes
 
-## 0.1.0 — unpublished preview
+## 0.1.0 — public preview
 
 - Added explicit CLI recording, session inventories, monitored roots and child process sampling.
 - Added explainable warning rules, YAML policy, retention and local SQLite storage.

@@ -4,7 +4,7 @@
 
 Did that coding session touch a credential file, start an installer or change a workflow? Launch the CLI through Runloom, replay the observed activity and review what actually changed on disk. Everything stays local. No account, cloud collector or paid API is required by Runloom.
 
-Install the supplied wheel with Python 3.11+ in a virtual environment. Run the monitor from the workspace you want to observe.
+[Download the wheel and checksums](https://github.com/royalcyberops/runloom-audit/releases/tag/v0.1.0). Install the wheel with Python 3.11+ in a virtual environment. Run the monitor from the workspace you want to observe.
 
 ```sh
 python -m pip install runloom_audit-0.1.0-py3-none-any.whl
@@ -12,7 +12,7 @@ runloom monitor -- codex
 runloom dashboard
 ```
 
-Open the private URL printed in the terminal. For live activity, start the dashboard in a second terminal before the run. Try **runloom demo** to add a clearly labelled synthetic recording without launching an agent. This is a local preview build. No registry or hosted release is assumed.
+Open the private URL printed in the terminal. For live activity, start the dashboard in a second terminal before the run. Try **runloom demo** to add a clearly labelled synthetic recording without launching an agent. This is a public preview. [Windows, macOS and Ubuntu CI passed for v0.1.0](https://github.com/royalcyberops/runloom-audit/actions/runs/49483627819).
 
 ![Dashboard with a synthetic credential warning](docs/overview.png)
 
