@@ -29,7 +29,7 @@ jobs:
           python -m playwright install --with-deps chromium
           python tests/browser.py
       - if: runner.os == 'Linux'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: runloom-wheel
           path: dist/*.whl
