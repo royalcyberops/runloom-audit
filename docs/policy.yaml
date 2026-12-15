@@ -1,0 +1,19 @@
+protected:
+- .github/workflows/*
+- .git/hooks/*
+sensitive:
+- .env*
+- '*.pem'
+- '*.key'
+- credentials*
+- id_rsa*
+- '*.pfx'
+allowed:
+- '*'
+commands:
+- '*chmod*'
+- '*icacls*'
+- '*sudo*'
+destinations: []
+threshold: Low
+retention_days: 30

@@ -1,0 +1,16 @@
+[build-system]
+requires=["setuptools>=77"]
+build-backend="setuptools.build_meta"
+[project]
+name="runloom-audit"
+version="0.1.0"
+description="Local session recorder for coding agents"
+requires-python=">=3.11"
+license="MIT"
+dependencies=["fastapi>=0.115","pydantic>=2.10","psutil>=6","watchdog>=6","PyYAML>=6","uvicorn>=0.34","websockets>=14"]
+[project.scripts]
+runloom="runloom.cli:main"
+[tool.setuptools]
+packages=["runloom","runloom.static","runloom.static.assets"]
+[tool.setuptools.package-data]
+runloom=["static/*","static/assets/*"]
